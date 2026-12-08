@@ -1,6 +1,6 @@
 # Telegram+ by Shuh Lab
 
-Telegram+ is a pilot AI assistant for Telegram Business conversations. A verified owner can define instructions in natural language, provide documents and spreadsheets, choose authorized chats, and route complex conversations to a human manager.
+Telegram+ helps teams handle customer conversations in Telegram Business and, for professional accounts with Meta messaging access, Instagram Direct. A verified owner can set instructions, attach reference documents and hand a conversation to a person.
 
 **Public website:** https://telegram-plus.m2g.pro/  
 **English website:** https://telegram-plus.m2g.pro/en/  
@@ -15,6 +15,14 @@ Telegram+ now allows **free self-service personal use** through the production b
 - **No subscription or automatic charge.** Paid top-ups and public paid checkout remain disabled. New companies cannot enable autonomous Telegram Business customer-chat access without a separate reviewed connection.
 - **Release videos with narration and captions:** [Русский (RU)](https://m2g.pro/pilots/release-videos/telegramplus-90day-free-start-ru.mp4) · [English (EN)](https://m2g.pro/pilots/release-videos/telegramplus-90day-free-start-en.mp4) · [Español (ES)](https://m2g.pro/pilots/release-videos/telegramplus-90day-free-start-es.mp4). Video files are release previews, **not** evidence of a YouTube upload.
 - **Full release record:** [CHANGELOG.md](CHANGELOG.md). Product website [RU](https://telegram-plus.m2g.pro/) · [EN](https://telegram-plus.m2g.pro/en/).
+
+## Instagram Direct in Telegram
+
+Open `/direct` in [@M2G_AIManager_bot](https://t.me/M2G_AIManager_bot?start=instagram_direct) to connect a professional Instagram account with Meta messaging access. Choose Observe, Drafts or Auto-replies. Each account has its own instructions and reference files. Upload a text-based PDF, DOCX, XLSX, CSV, TXT or JSON file (up to 7 MB), or attach a copy from your active Telegram+ project.
+
+Open **Conversations → Direct** to see messages received since connection. Each entry identifies the Instagram account and customer. Incoming messages, drafts, automated replies and manual replies are labelled separately. **Reply in Direct** sends from that Instagram account to that customer within the reply window and pauses automatic replies in that conversation.
+
+**По-русски.** Откройте `/direct`, выберите профессиональный аккаунт с разрешением Meta на сообщения и задайте его инструкции и файлы. В разделе **Переписки → Direct** видно, кто написал, на какой аккаунт и куда уйдёт ручной ответ.
 
 ## Capabilities
 

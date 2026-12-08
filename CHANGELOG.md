@@ -1,5 +1,11 @@
 # Telegram+ — Release notes
 
+## 2026-12-08 — Instagram Direct conversations in Telegram+
+
+- Manage instructions, reference files and reply modes separately for each connected Instagram professional account with Meta messaging access.
+- View incoming messages, unsent drafts, automated replies and manual replies in the Telegram bot. Each thread shows the Instagram account, the customer and the message direction.
+- Reply to a customer from the selected account within the Instagram reply window. A manual reply pauses automation in that conversation.
+
 ## 2026-11-25 — Free personal start (verified production)
 
 **User problem:** the official Telegram+ bot previously greeted new visitors with a closed-pilot notice, forcing them to request manual access even for occasional personal use.
