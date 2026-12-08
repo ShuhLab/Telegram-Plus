@@ -2,6 +2,8 @@
 
 ## 2026-12-08 — Instagram Direct conversations in Telegram+
 
+- Read recent history from Instagram in the selected account. A read-only sync brings in new messages alongside webhook delivery. Importing messages does not trigger replies.
+
 - Manage instructions, reference files and reply modes separately for each connected Instagram professional account with Meta messaging access.
 - View incoming messages, unsent drafts, automated replies and manual replies in the Telegram bot. Each thread shows the Instagram account, the customer and the message direction.
 - Reply to a customer from the selected account within the Instagram reply window. A manual reply pauses automation in that conversation.

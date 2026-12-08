@@ -20,7 +20,7 @@ Telegram+ now allows **free self-service personal use** through the production b
 
 Open `/direct` in [@M2G_AIManager_bot](https://t.me/M2G_AIManager_bot?start=instagram_direct) to connect a professional Instagram account with Meta messaging access. Choose Observe, Drafts or Auto-replies. Each account has its own instructions and reference files. Upload a text-based PDF, DOCX, XLSX, CSV, TXT or JSON file (up to 7 MB), or attach a copy from your active Telegram+ project.
 
-Open **Conversations → Direct** to see messages received since connection. Each entry identifies the Instagram account and customer. Incoming messages, drafts, automated replies and manual replies are labelled separately. **Reply in Direct** sends from that Instagram account to that customer within the reply window and pauses automatic replies in that conversation.
+[Open Direct conversations in Telegram](https://t.me/M2G_AIManager_bot?start=instagram_inbox) to see incoming and outgoing messages. Use **Load recent conversations** in the account settings to include recent Instagram history. Loading history never triggers automatic replies. Each entry identifies the Instagram account and customer. Incoming messages, drafts, automated replies and manual replies are labelled separately. **Reply in Direct** sends from that Instagram account to that customer within the reply window and pauses automatic replies in that conversation.
 
 **По-русски.** Откройте `/direct`, выберите профессиональный аккаунт с разрешением Meta на сообщения и задайте его инструкции и файлы. В разделе **Переписки → Direct** видно, кто написал, на какой аккаунт и куда уйдёт ручной ответ.
 
